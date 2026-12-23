@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://everxcloud.ai/en?utm_source=github&utm_medium=readme&utm_campaign=brand">
+  <a href="https://everxcloud.ai/en?utm_source=github&utm_medium=social&utm_campaign=brand">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="assets/everxcloud-logo-on-dark.png">
       <img src="assets/everxcloud-logo-on-light.png" alt="EverXCloud: Every GPU. One provider." width="420">
