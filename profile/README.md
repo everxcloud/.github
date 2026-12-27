@@ -32,4 +32,4 @@ EverXCloud Inc. is the merchant of record on every rental: one prepaid USD balan
 | [llama-70b-gpu-memory](https://github.com/everxcloud/llama-70b-gpu-memory) | Which GPUs hold Llama 70B, by precision |
 | [everxcloud-mcp](https://github.com/everxcloud/everxcloud-mcp) | MCP server: live GPU prices inside your AI assistant |
 
-Community: [X](https://x.com/Everxcloudai) · [LinkedIn](https://www.linkedin.com/company/everxcloud-ai/) · [Hugging Face](https://huggingface.co/everxcloud) · [YouTube](https://www.youtube.com/@everxcloud) · [Discord](https://discord.gg/Xe2yzubgb)
+Community: [X](https://x.com/Everxcloudai) · [LinkedIn](https://www.linkedin.com/company/everxcloud-ai/) · [Hugging Face](https://huggingface.co/everxcloud) · [YouTube](https://www.youtube.com/@everxcloud) · [Discord](https://discord.gg/ED4SA6tQDj)
