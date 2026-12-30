@@ -31,5 +31,8 @@ EverXCloud Inc. is the merchant of record on every rental: one prepaid USD balan
 | [h100-monthly-budget](https://github.com/everxcloud/h100-monthly-budget) | H100 cost per month from the hours you really use |
 | [llama-70b-gpu-memory](https://github.com/everxcloud/llama-70b-gpu-memory) | Which GPUs hold Llama 70B, by precision |
 | [everxcloud-mcp](https://github.com/everxcloud/everxcloud-mcp) | MCP server: live GPU prices inside your AI assistant |
+| [mcp-gpu-picker](https://github.com/everxcloud/mcp-gpu-picker) | Let an AI agent pick a GPU that fits your model and budget over MCP, read-only |
+| [b300-mig-slice-planner](https://github.com/everxcloud/b300-mig-slice-planner) | Which B300 288GB MIG slice fits your model, and its hourly cost |
+| [gpu-server-rental-earnings](https://github.com/everxcloud/gpu-server-rental-earnings) | What a GPU server earns rented by the hour: occupancy, electricity, fee |
 
 Community: [X](https://x.com/Everxcloudai) · [LinkedIn](https://www.linkedin.com/company/everxcloud-ai/) · [Hugging Face](https://huggingface.co/everxcloud) · [YouTube](https://www.youtube.com/@everxcloud) · [Discord](https://discord.gg/ED4SA6tQDj)
