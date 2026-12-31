@@ -35,5 +35,6 @@ EverXCloud Inc. is the merchant of record on every rental: one prepaid USD balan
 | [b300-mig-slice-planner](https://github.com/everxcloud/b300-mig-slice-planner) | Which B300 288GB MIG slice fits your model, and its hourly cost |
 | [gpu-server-rental-earnings](https://github.com/everxcloud/gpu-server-rental-earnings) | What a GPU server earns rented by the hour: occupancy, electricity, fee |
 | [comfyui-flux-gpu-picker](https://github.com/everxcloud/comfyui-flux-gpu-picker) | Which GPU your ComfyUI + Flux setup needs (FP8 or BF16), lowest hourly price in stock |
+| [lora-96gb-gpu-fit](https://github.com/everxcloud/lora-96gb-gpu-fit) | LoRA or QLoRA on a rented 96GB GPU: which RTX PRO 6000 slice fits your model, priced from the live feed |
 
 Community: [X](https://x.com/Everxcloudai) · [LinkedIn](https://www.linkedin.com/company/everxcloud-ai/) · [Hugging Face](https://huggingface.co/everxcloud) · [YouTube](https://www.youtube.com/@everxcloud) · [Discord](https://discord.gg/ED4SA6tQDj)
