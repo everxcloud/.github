@@ -34,5 +34,6 @@ EverXCloud Inc. is the merchant of record on every rental: one prepaid USD balan
 | [mcp-gpu-picker](https://github.com/everxcloud/mcp-gpu-picker) | Let an AI agent pick a GPU that fits your model and budget over MCP, read-only |
 | [b300-mig-slice-planner](https://github.com/everxcloud/b300-mig-slice-planner) | Which B300 288GB MIG slice fits your model, and its hourly cost |
 | [gpu-server-rental-earnings](https://github.com/everxcloud/gpu-server-rental-earnings) | What a GPU server earns rented by the hour: occupancy, electricity, fee |
+| [comfyui-flux-gpu-picker](https://github.com/everxcloud/comfyui-flux-gpu-picker) | Which GPU your ComfyUI + Flux setup needs (FP8 or BF16), lowest hourly price in stock |
 
 Community: [X](https://x.com/Everxcloudai) · [LinkedIn](https://www.linkedin.com/company/everxcloud-ai/) · [Hugging Face](https://huggingface.co/everxcloud) · [YouTube](https://www.youtube.com/@everxcloud) · [Discord](https://discord.gg/ED4SA6tQDj)
