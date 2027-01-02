@@ -37,5 +37,7 @@ EverXCloud Inc. is the merchant of record on every rental: one prepaid USD balan
 | [comfyui-flux-gpu-picker](https://github.com/everxcloud/comfyui-flux-gpu-picker) | Which GPU your ComfyUI + Flux setup needs (FP8 or BF16), lowest hourly price in stock |
 | [lora-96gb-gpu-fit](https://github.com/everxcloud/lora-96gb-gpu-fit) | LoRA or QLoRA on a rented 96GB GPU: which RTX PRO 6000 slice fits your model, priced from the live feed |
 | [rtx-4090-rental-cost](https://github.com/everxcloud/rtx-4090-rental-cost) | Rent an RTX 4090 by the hour: live price and the 24-48 GB cards that replace it, ranked by memory bandwidth per dollar |
+| [pytorch-gpu-cloud-wheel-check](https://github.com/everxcloud/pytorch-gpu-cloud-wheel-check) | PyTorch GPU cloud ready to use: which CUDA wheel each rented GPU needs (Blackwell = cu128+), with live prices and a 2-second check |
+| [gpu-price-by-region](https://github.com/everxcloud/gpu-price-by-region) | GPU rental price by region: the same card costs up to 3x more depending on where it runs, from the live feed |
 
 Community: [X](https://x.com/Everxcloudai) · [LinkedIn](https://www.linkedin.com/company/everxcloud-ai/) · [Hugging Face](https://huggingface.co/everxcloud) · [YouTube](https://www.youtube.com/@everxcloud) · [Discord](https://discord.gg/ED4SA6tQDj)
